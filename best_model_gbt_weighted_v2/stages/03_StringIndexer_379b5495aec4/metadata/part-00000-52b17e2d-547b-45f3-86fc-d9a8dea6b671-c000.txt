@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1781246340484,"sparkVersion":"4.1.1","uid":"StringIndexer_379b5495aec4","paramMap":{"handleInvalid":"keep","inputCol":"urban_or_rural_area","outputCol":"urban_or_rural_area_idx"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_379b5495aec4__output","stringOrderType":"frequencyDesc"}}

@@ -1,0 +1,3 @@
+v1
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-b4a687c2-0060-47e8-91dd-d357097a43fb-c000.snappy.parquet","timestamp":1784463385929,"batchId":75}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-d27186e9-f66a-4833-97eb-2cb6683337d5-c000.snappy.parquet","timestamp":1784463388854,"batchId":75}

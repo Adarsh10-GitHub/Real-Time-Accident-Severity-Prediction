@@ -1,0 +1,12 @@
+v1
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-29afd4fe-be07-4158-98da-43d72c890555-c000.snappy.parquet","timestamp":1784462136726,"batchId":0}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-faad094f-50f6-4751-ab5f-d2c06a26caaa-c000.snappy.parquet","timestamp":1784462717610,"batchId":1}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-7a27434e-45a0-442b-9d8f-4ee61f1ad67e-c000.snappy.parquet","timestamp":1784462960954,"batchId":2}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-2b436bdb-9993-4749-99a4-02889e84863f-c000.snappy.parquet","timestamp":1784462965937,"batchId":3}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-bff8f1cf-569c-4233-8e05-724d5083c325-c000.snappy.parquet","timestamp":1784462971150,"batchId":4}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-7d02dd72-b46f-4908-8388-4501601ab3c0-c000.snappy.parquet","timestamp":1784462977667,"batchId":5}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-1f73e3cf-d730-4ecb-8800-88db293b835d-c000.snappy.parquet","timestamp":1784462981775,"batchId":6}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-ef6c03b1-80b0-446c-bc40-e290c72ffbb6-c000.snappy.parquet","timestamp":1784462984872,"batchId":7}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-a89599a6-d59d-4441-aa2f-45154e0efa88-c000.snappy.parquet","timestamp":1784462987929,"batchId":7}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-8e1d7dd5-c8a8-41cb-a2df-d219c22dd625-c000.snappy.parquet","timestamp":1784462993869,"batchId":8}
+{"path":"file:///home/jovyan/work/parquet/task2/high_severity/part-00000-3c08a13f-af52-46d7-bb0e-e0e14bb91f06-c000.snappy.parquet","timestamp":1784462997225,"batchId":9}

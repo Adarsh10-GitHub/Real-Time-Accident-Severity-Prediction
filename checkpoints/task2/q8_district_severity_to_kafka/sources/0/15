@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/jovyan/work/parquet/task2/district_severity/part-00000-cd98c4cb-4fed-4253-8a19-475ae2360790-c000.snappy.parquet","timestamp":1784463363994,"batchId":15}
+{"path":"file:///home/jovyan/work/parquet/task2/district_severity/part-00001-208f87eb-6449-4b0d-bea7-294ca388566b-c000.snappy.parquet","timestamp":1784463363994,"batchId":15}
+{"path":"file:///home/jovyan/work/parquet/task2/district_severity/part-00002-ddb5ddc1-15fe-4b7c-a3b7-bd10882eb3f7-c000.snappy.parquet","timestamp":1784463364095,"batchId":15}
+{"path":"file:///home/jovyan/work/parquet/task2/district_severity/part-00003-f69e20a7-7f74-4b91-a627-f96a42acf9ba-c000.snappy.parquet","timestamp":1784463364176,"batchId":15}
